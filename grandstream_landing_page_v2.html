@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام Grandstream للاتصالات الموحدة - عرض خاص 53% خصم | ميسان</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #1a7f5e 0%, #0d4a38 100%);
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(26, 127, 94, 0.95) 0%, rgba(13, 74, 56, 0.95) 100%), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="1200" height="600" fill="url(%23grid)" /></svg>');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .cta-button {
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(255, 107, 53, 0.4);
+        }
+        
+        .feature-card {
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: #1a7f5e;
+            box-shadow: 0 10px 30px rgba(26, 127, 94, 0.15);
+        }
+        
+        .price-badge {
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .sticky-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            display: none;
+        }
+        
+        .sticky-cta.show {
+            display: block;
+        }
+        
+        .testimonial-card {
+            background: #f8f9fa;
+            border-right: 4px solid #1a7f5e;
+        }
+        
+        .countdown {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff6b35;
+        }
+        
+        .image-placeholder {
+            background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 14px;
+            text-align: center;
+        }
+        
+        .spec-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .spec-item:last-child {
+            border-bottom: none;
+        }
+        
+        .spec-icon {
+            width: 40px;
+            height: 40px;
+            background: #f0f9f7;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1a7f5e;
+            font-weight: bold;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .comparison-table th,
+        .comparison-table td {
+            padding: 16px;
+            text-align: right;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .comparison-table th {
+            background: #f8f9fa;
+            font-weight: bold;
+            color: #1a7f5e;
+        }
+        
+        .comparison-table tr:hover {
+            background: #f8f9fa;
+        }
+        
+        .check-mark {
+            color: #1a7f5e;
+            font-weight: bold;
+        }
+        
+        .cross-mark {
+            color: #999;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-phone text-green-700 text-xl"></i>
+                <span class="font-bold text-gray-800">ميسان الرياض</span>
+            </div>
+            <div class="flex gap-4 items-center">
+                <a href="tel:0540807165" class="text-green-700 font-bold hover:text-green-900">0540807165</a>
+                <button class="cta-button text-white px-6 py-2 rounded-lg font-bold">احجز الآن</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg py-24 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <!-- Left Content -->
+            <div class="z-10">
+                <div class="price-badge inline-block bg-red-500 text-white px-4 py-2 rounded-full mb-6 font-bold">
+                    🎉 خصم 53% - كمية محدودة!
+                </div>
+                
+                <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                    حوّل جوالك إلى سنترال متكامل
+                </h1>
+                
+                <p class="text-xl mb-8 text-gray-100 leading-relaxed">
+                    أدر فريقك من أي مكان بكل سهولة. مكالمات موحدة، تحكم كامل، وأمان عالي في منصة واحدة. نظام Grandstream يوفر لك حلاً متكاملاً يجمع كل وسائل التواصل (مكالمات، دردشة، بريد) في مكان واحد.
+                </p>
+                
+                <!-- Key Benefits -->
+                <div class="grid grid-cols-2 gap-4 mb-8">
+                    <div class="flex gap-3 items-start">
+                        <i class="fas fa-check-circle text-yellow-300 text-2xl flex-shrink-0"></i>
+                        <div>
+                            <p class="font-bold text-sm">متابعة فورية</p>
+                            <p class="text-xs text-gray-200">راقب أداء فريقك لحظة بلحظة</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3 items-start">
+                        <i class="fas fa-check-circle text-yellow-300 text-2xl flex-shrink-0"></i>
+                        <div>
+                            <p class="font-bold text-sm">تركيب مجاني</p>
+                            <p class="text-xs text-gray-200">فريق مختص يركبه لك</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3 items-start">
+                        <i class="fas fa-check-circle text-yellow-300 text-2xl flex-shrink-0"></i>
+                        <div>
+                            <p class="font-bold text-sm">أمان عالي</p>
+                            <p class="text-xs text-gray-200">حماية تامة لبياناتك</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-3 items-start">
+                        <i class="fas fa-check-circle text-yellow-300 text-2xl flex-shrink-0"></i>
+                        <div>
+                            <p class="font-bold text-sm">دعم مستمر</p>
+                            <p class="text-xs text-gray-200">معك دائماً بعد التركيب</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pricing -->
+                <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 mb-8 border border-white border-opacity-20">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div>
+                            <p class="text-gray-200 text-sm">السعر الأصلي</p>
+                            <p class="text-2xl line-through text-gray-300">4,700 ريال</p>
+                        </div>
+                        <div class="text-3xl">→</div>
+                        <div>
+                            <p class="text-gray-200 text-sm">السعر الآن</p>
+                            <p class="text-4xl font-bold text-yellow-300">2,200 ريال</p>
+                        </div>
+                    </div>
+                    <p class="text-green-200 font-bold">✓ شامل الضريبة + التركيب مجاني + دعم فني مستمر</p>
+                </div>
+                
+                <!-- CTA Buttons -->
+                <div class="flex gap-4 flex-wrap">
+                    <button class="cta-button text-white px-8 py-4 rounded-lg font-bold text-lg hover:shadow-lg">
+                        <i class="fas fa-check-circle ml-2"></i> احجز العرض الآن
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-green-700 transition">
+                        <i class="fas fa-phone ml-2"></i> اتصل بنا
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Right Image -->
+            <div class="relative">
+                <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-8 border border-white border-opacity-20">
+                    <div class="image-placeholder rounded-lg" style="height: 400px; background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);">
+                        <div class="text-center">
+                            <i class="fas fa-phone-volume text-6xl text-yellow-300 mb-6"></i>
+                            <p class="text-xl font-bold mb-4">نظام Grandstream</p>
+                            <p class="text-gray-100 text-sm">الحل الأمثل للاتصالات الموحدة</p>
+                            <p class="text-gray-200 text-xs mt-4">صورة توضيحية - الجهاز الفعلي أحدث وأكثر تطوراً</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4 text-gray-800">
+                هل تعاني من هذه المشاكل؟
+            </h2>
+            <p class="text-center text-gray-600 mb-12 text-lg">
+                معظم الشركات تواجه نفس التحديات في إدارة الاتصالات
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="flex gap-4 p-6 bg-white rounded-lg shadow-sm border-r-4 border-red-500 hover:shadow-md transition">
+                    <i class="fas fa-times-circle text-red-500 text-3xl flex-shrink-0"></i>
+                    <div>
+                        <h3 class="font-bold text-gray-800 mb-2">مكالمات العملاء تضيع</h3>
+                        <p class="text-gray-600">الموظف خارج المكتب والعميل لا يستطيع الوصول إليه؟ النتيجة: فرص ضائعة وعملاء غاضبون.</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4 p-6 bg-white rounded-lg shadow-sm border-r-4 border-red-500 hover:shadow-md transition">
+                    <i class="fas fa-times-circle text-red-500 text-3xl flex-shrink-0"></i>
+                    <div>
+                        <h3 class="font-bold text-gray-800 mb-2">صعوبة متابعة الأداء</h3>
+                        <p class="text-gray-600">لا تعرف جودة رد موظفيك على العملاء؟ لا يمكنك قياس الأداء أو تحسينه.</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4 p-6 bg-white rounded-lg shadow-sm border-r-4 border-red-500 hover:shadow-md transition">
+                    <i class="fas fa-times-circle text-red-500 text-3xl flex-shrink-0"></i>
+                    <div>
+                        <h3 class="font-bold text-gray-800 mb-2">تكاليف عالية جداً</h3>
+                        <p class="text-gray-600">ربط الفروع يكلفك الكثير كل شهر؟ الفواتير تزداد بدون أي فائدة واضحة.</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4 p-6 bg-white rounded-lg shadow-sm border-r-4 border-red-500 hover:shadow-md transition">
+                    <i class="fas fa-times-circle text-red-500 text-3xl flex-shrink-0"></i>
+                    <div>
+                        <h3 class="font-bold text-gray-800 mb-2">فوضى الأسلاك والتعقيد</h3>
+                        <p class="text-gray-600">السنترال القديم معقد وغير احترافي؟ صيانة مستمرة وتوقفات متكررة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4 text-gray-800">
+                ✅ الحل: نظام Grandstream من ميسان
+            </h2>
+            <p class="text-center text-gray-600 mb-16 text-lg">
+                منصة موحدة تجمع كل وسائل التواصل في مكان واحد - مكالمات، دردشة، بريد، وتقارير
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card p-8 bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-mobile-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-gray-800">📱 مكتبك في جيبك</h3>
+                    <p class="text-center text-gray-700 mb-4">تطبيق ذكي يحول جوالات موظفيك إلى تحويلات مكتبية احترافية.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>✓ استقبال المكالمات برقم الشركة</li>
+                        <li>✓ العميل يشعر أنك قريب دائماً</li>
+                        <li>✓ لا توقف للعمل حتى خارج المكتب</li>
+                    </ul>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card p-8 bg-gradient-to-br from-purple-50 to-purple-100 rounded-lg">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-microphone text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-gray-800">🎙️ تسجيل ومراقبة</h3>
+                    <p class="text-center text-gray-700 mb-4">سجل كل مكالمة وراقب جودة الأداء بسهولة.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>✓ تسجيل كامل المكالمات</li>
+                        <li>✓ قياس جودة الخدمة</li>
+                        <li>✓ تدريب الموظفين بناءً على البيانات</li>
+                    </ul>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="feature-card p-8 bg-gradient-to-br from-green-50 to-green-100 rounded-lg">
+                    <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-green-600 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-building text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-gray-800">🏢 ربط الفروع مجاناً</h3>
+                    <p class="text-center text-gray-700 mb-4">تواصل داخلي بين فروع شركتك بدون تكاليف إضافية.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>✓ مكالمات داخلية مجانية</li>
+                        <li>✓ توسع بدون فواتير إضافية</li>
+                        <li>✓ تنسيق أسهل بين الفروع</li>
+                    </ul>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="feature-card p-8 bg-gradient-to-br from-orange-50 to-orange-100 rounded-lg">
+                    <div class="w-16 h-16 bg-gradient-to-br from-orange-400 to-orange-600 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-robot text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-gray-800">🤖 رد آلي ذكي</h3>
+                    <p class="text-center text-gray-700 mb-4">توجيه ذكي للعملاء يعكس احترافية علامتك التجارية.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>✓ توجيه تلقائي للقسم الصحيح</li>
+                        <li>✓ رسائل ترحيب احترافية</li>
+                        <li>✓ تقليل وقت الانتظار</li>
+                    </ul>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="feature-card p-8 bg-gradient-to-br from-red-50 to-red-100 rounded-lg">
+                    <div class="w-16 h-16 bg-gradient-to-br from-red-400 to-red-600 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-wifi text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-gray-800">📡 بدون أسلاك</h3>
+                    <p class="text-center text-gray-700 mb-4">هواتف تعمل عبر Wi-Fi - بيئة عمل مرتبة واحترافية.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>✓ لا حاجة لأسلاك معقدة</li>
+                        <li>✓ مظهر احترافي وأنيق</li>
+                        <li>✓ سهل التنقل والتركيب</li>
+                    </ul>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="feature-card p-8 bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-lg">
+                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i class="fas fa-lock text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-gray-800">🔒 أمان عالي</h3>
+                    <p class="text-center text-gray-700 mb-4">حماية تامة لبياناتك ومكالمات عملائك.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>✓ تشفير عالي المستوى</li>
+                        <li>✓ حماية بيانات العملاء</li>
+                        <li>✓ معايير أمان عالمية</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Specifications -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">
+                📊 المواصفات التفصيلية
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Left Column -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-8 text-gray-800">المميزات الرئيسية</h3>
+                    
+                    <div class="spec-item">
+                        <div class="spec-icon">📞</div>
+                        <div>
+                            <p class="font-bold text-gray-800">عدد التحويلات</p>
+                            <p class="text-gray-600">حتى 1000 تحويلة متزامنة</p>
+                        </div>
+                    </div>
+                    
+                    <div class="spec-item">
+                        <div class="spec-icon">👥</div>
+                        <div>
+                            <p class="font-bold text-gray-800">عدد المستخدمين</p>
+                            <p class="text-gray-600">غير محدود (حسب الحاجة)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="spec-item">
+                        <div class="spec-icon">🌐</div>
+                        <div>
+                            <p class="font-bold text-gray-800">الاتصال</p>
+                            <p class="text-gray-600">عبر الإنترنت (VoIP) أو خطوط تقليدية</p>
+                        </div>
+                    </div>
+                    
+                    <div class="spec-item">
+                        <div class="spec-icon">💾</div>
+                        <div>
+                            <p class="font-bold text-gray-800">التخزين</p>
+                            <p class="text-gray-600">تسجيلات غير محدودة (Cloud)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="spec-item">
+                        <div class="spec-icon">📱</div>
+                        <div>
+                            <p class="font-bold text-gray-800">التطبيق</p>
+                            <p class="text-gray-600">iOS و Android و Windows</p>
+                        </div>
+                    </div>
+                    
+                    <div class="spec-item">
+                        <div class="spec-icon">⏰</div>
+                        <div>
+                            <p class="font-bold text-gray-800">التوفر</p>
+                            <p class="text-gray-600">24/7 مع ضمان 99.9%</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-8 text-gray-800">ما يشمله العرض</h3>
+                    
+                    <div class="bg-white rounded-lg p-8 border-2 border-green-500">
+                        <div class="space-y-4">
+                            <div class="flex gap-3 items-start">
+                                <i class="fas fa-check-circle text-green-600 text-2xl flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-800">الجهاز الرئيسي</p>
+                                    <p class="text-gray-600 text-sm">Grandstream Central Server + 5 هواتف ذكية</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-3 items-start">
+                                <i class="fas fa-check-circle text-green-600 text-2xl flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-800">التركيب والإعداد</p>
+                                    <p class="text-gray-600 text-sm">تركيب احترافي مجاني + اختبار شامل</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-3 items-start">
+                                <i class="fas fa-check-circle text-green-600 text-2xl flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-800">التدريب</p>
+                                    <p class="text-gray-600 text-sm">تدريب كامل لفريقك على النظام</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-3 items-start">
+                                <i class="fas fa-check-circle text-green-600 text-2xl flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-800">الدعم الفني</p>
+                                    <p class="text-gray-600 text-sm">دعم 24/7 مدى الحياة</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-3 items-start">
+                                <i class="fas fa-check-circle text-green-600 text-2xl flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-800">الضمان</p>
+                                    <p class="text-gray-600 text-sm">ضمان 3 سنوات على الأجهزة</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-3 items-start">
+                                <i class="fas fa-check-circle text-green-600 text-2xl flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-800">التحديثات</p>
+                                    <p class="text-gray-600 text-sm">تحديثات مجانية دورية</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">
+                📈 مقارنة: Grandstream vs السنترال القديم
+            </h2>
+            
+            <div class="overflow-x-auto">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>المميزة</th>
+                            <th>السنترال القديم</th>
+                            <th>Grandstream من ميسان</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">العمل من المنزل</td>
+                            <td><span class="cross-mark">❌ غير ممكن</span></td>
+                            <td><span class="check-mark">✅ ممكن بالكامل</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">متابعة الأداء</td>
+                            <td><span class="cross-mark">❌ لا توجد</span></td>
+                            <td><span class="check-mark">✅ تقارير مفصلة</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">تسجيل المكالمات</td>
+                            <td><span class="cross-mark">❌ صعب جداً</span></td>
+                            <td><span class="check-mark">✅ تلقائي وسهل</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">ربط الفروع</td>
+                            <td><span class="cross-mark">❌ مكلف جداً</span></td>
+                            <td><span class="check-mark">✅ مجاني</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">الأمان</td>
+                            <td><span class="cross-mark">❌ ضعيف</span></td>
+                            <td><span class="check-mark">✅ عالي جداً</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">سهولة الاستخدام</td>
+                            <td><span class="cross-mark">❌ معقد</span></td>
+                            <td><span class="check-mark">✅ بسيط جداً</span></td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">التكاليف السنوية</td>
+                            <td><span class="cross-mark">❌ 15,000+ ريال</span></td>
+                            <td><span class="check-mark">✅ 2,200 ريال فقط</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Maysan Section -->
+    <section class="py-20 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">
+                🏆 لماذا تختار ميسان بالذات؟
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="flex gap-4 items-start bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 border border-white border-opacity-20">
+                    <i class="fas fa-certificate text-yellow-300 text-3xl flex-shrink-0 mt-1"></i>
+                    <div>
+                        <h3 class="font-bold text-xl mb-2">موزع معتمد رسمي</h3>
+                        <p class="text-gray-100">نحن موزع معتمد لـ Grandstream في السعودية. ليس مجرد جهاز، بل شراكة نجاح طويلة الأمد.</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4 items-start bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 border border-white border-opacity-20">
+                    <i class="fas fa-tools text-yellow-300 text-3xl flex-shrink-0 mt-1"></i>
+                    <div>
+                        <h3 class="font-bold text-xl mb-2">تركيب احترافي</h3>
+                        <p class="text-gray-100">فريق هندسي مختص يضمن لك تشغيلاً مثالياً بدون أي مشاكل أو توقفات.</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4 items-start bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 border border-white border-opacity-20">
+                    <i class="fas fa-headset text-yellow-300 text-3xl flex-shrink-0 mt-1"></i>
+                    <div>
+                        <h3 class="font-bold text-xl mb-2">دعم فني مستمر</h3>
+                        <p class="text-gray-100">لا نتركك بعد التركيب. نحن معك دائماً لضمان استقرار النظام وحل أي مشاكل.</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4 items-start bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-6 border border-white border-opacity-20">
+                    <i class="fas fa-tag text-yellow-300 text-3xl flex-shrink-0 mt-1"></i>
+                    <div>
+                        <h3 class="font-bold text-xl mb-2">أسعار تنافسية</h3>
+                        <p class="text-gray-100">أفضل سعر في السوق مع جودة عالية وضمان كامل وخدمة ممتازة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">
+                ⭐ ماذا يقول عملاؤنا؟
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="testimonial-card p-8 rounded-lg hover:shadow-lg transition">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "نظام Grandstream غيّر طريقة عملنا تماماً. الآن نتحكم في كل شيء من مكان واحد وفريقنا أكثر إنتاجية بـ 40% على الأقل. الدعم الفني من ميسان ممتاز جداً."
+                    </p>
+                    <p class="font-bold text-gray-800">أحمد الدعيع</p>
+                    <p class="text-gray-600 text-sm">مدير عام شركة تسويق رقمي</p>
+                </div>
+                
+                <div class="testimonial-card p-8 rounded-lg hover:shadow-lg transition">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "التركيب كان سريع واحترافي جداً. ما واجهنا أي مشاكل على الإطلاق. الآن نستطيع أن نعمل من أي مكان بكل ثقة. الخصم كان رائع جداً."
+                    </p>
+                    <p class="font-bold text-gray-800">فاطمة الشمري</p>
+                    <p class="text-gray-600 text-sm">مديرة موارد بشرية</p>
+                </div>
+                
+                <div class="testimonial-card p-8 rounded-lg hover:shadow-lg transition">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "استثمار ممتاز لأي شركة تريد تحسين اتصالاتها. القيمة المضافة أكبر من السعر بكثير. الآن نستطيع تسجيل المكالمات وتحليل الأداء بسهولة."
+                    </p>
+                    <p class="font-bold text-gray-800">محمد الغامدي</p>
+                    <p class="text-gray-600 text-sm">مالك شركة استشارات</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-24 gradient-bg text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">
+                🎯 لا تفوت الفرصة!
+            </h2>
+            <p class="text-xl mb-8 text-gray-100">
+                العرض ساري حتى نفاد الكمية. احجز الآن وحصل على تركيب مجاني + دعم فني مستمر + تدريب كامل.
+            </p>
+            
+            <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-lg p-8 mb-8 border border-white border-opacity-20">
+                <p class="text-2xl font-bold mb-2">السعر الآن:</p>
+                <p class="text-6xl font-bold text-yellow-300 mb-4">2,200 ريال</p>
+                <p class="text-gray-100 text-lg">وفر 2,500 ريال (خصم 53%)</p>
+                <p class="text-gray-200 text-sm mt-4">شامل الضريبة + التركيب المجاني + الدعم الفني</p>
+            </div>
+            
+            <form class="bg-white rounded-lg p-8 text-gray-800 max-w-md mx-auto mb-8">
+                <h3 class="text-xl font-bold mb-6 text-gray-800">احجز الآن</h3>
+                <div class="mb-4">
+                    <input type="text" placeholder="الاسم الكامل" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-700" required>
+                </div>
+                <div class="mb-4">
+                    <input type="tel" placeholder="رقم الجوال" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-700" required>
+                </div>
+                <div class="mb-4">
+                    <input type="email" placeholder="البريد الإلكتروني (اختياري)" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-700">
+                </div>
+                <div class="mb-6">
+                    <textarea placeholder="ملاحظات أو أسئلة..." rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-green-700"></textarea>
+                </div>
+                <button type="submit" class="cta-button w-full text-white py-3 rounded-lg font-bold text-lg">
+                    <i class="fas fa-check-circle ml-2"></i> تأكيد الحجز الآن
+                </button>
+            </form>
+            
+            <p class="text-gray-100 text-lg">
+                أو اتصل بنا مباشرة: <a href="tel:0540807165" class="font-bold text-yellow-300 hover:text-yellow-200">📞 0540807165</a>
+            </p>
+            <p class="text-gray-200 text-sm mt-4">
+                البريد الإلكتروني: <a href="mailto:Sales@maysan-it.com" class="text-yellow-300 hover:text-yellow-200">Sales@maysan-it.com</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">
+                ❓ الأسئلة الشائعة
+            </h2>
+            
+            <div class="space-y-6">
+                <div class="bg-gray-50 p-6 rounded-lg border-r-4 border-green-700">
+                    <h3 class="font-bold text-gray-800 mb-2">كم يستغرق التركيب؟</h3>
+                    <p class="text-gray-600">التركيب يستغرق 2-4 ساعات فقط حسب حجم الشركة. فريقنا يعمل بكفاءة عالية.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg border-r-4 border-green-700">
+                    <h3 class="font-bold text-gray-800 mb-2">هل يمكن إضافة هواتف إضافية لاحقاً؟</h3>
+                    <p class="text-gray-600">نعم، يمكنك إضافة هواتف وموظفين بسهولة في أي وقت. النظام قابل للتوسع.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg border-r-4 border-green-700">
+                    <h3 class="font-bold text-gray-800 mb-2">ماذا لو حدثت مشكلة تقنية؟</h3>
+                    <p class="text-gray-600">لدينا فريق دعم فني 24/7 جاهز لمساعدتك. نرد على الاتصالات في أقل من ساعة.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg border-r-4 border-green-700">
+                    <h3 class="font-bold text-gray-800 mb-2">هل هناك تكاليف إضافية بعد الشراء؟</h3>
+                    <p class="text-gray-600">لا، السعر شامل كل شيء. لا توجد تكاليف مخفية أو رسوم إضافية.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg border-r-4 border-green-700">
+                    <h3 class="font-bold text-gray-800 mb-2">هل النظام آمن؟</h3>
+                    <p class="text-gray-600">نعم، النظام يستخدم تشفير عالي المستوى ومعايير أمان عالمية. بياناتك محمية تماماً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="font-bold text-white mb-4">ميسان الرياض</h4>
+                    <p class="text-sm">موزع معتمد لحلول تكنولوجيا المعلومات والاتصالات الموحدة. نحن شركاء نجاحك.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">التواصل</h4>
+                    <p class="text-sm mb-2">📞 0540807165</p>
+                    <p class="text-sm mb-2">📞 0534080555</p>
+                    <p class="text-sm">📧 Sales@maysan-it.com</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">المتابعة</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-white"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="hover:text-white"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">الخدمات</h4>
+                    <p class="text-sm mb-2">• حلول الاتصالات</p>
+                    <p class="text-sm mb-2">• الأمن السيبراني</p>
+                    <p class="text-sm">• الدعم الفني 24/7</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-center text-sm">
+                <p>© 2025 ميسان الرياض. جميع الحقوق محفوظة. | <a href="#" class="hover:text-white">سياسة الخصوصية</a> | <a href="#" class="hover:text-white">الشروط والأحكام</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA Button (Mobile) -->
+    <div class="sticky-cta show">
+        <button class="cta-button text-white px-6 py-3 rounded-full font-bold shadow-lg flex items-center gap-2 hover:shadow-xl">
+            <i class="fas fa-phone"></i> احجز الآن
+        </button>
+    </div>
+
+    <script>
+        // Smooth scroll for CTA buttons
+        document.querySelectorAll('.cta-button').forEach(button => {
+            button.addEventListener('click', function() {
+                const form = document.querySelector('form');
+                if (form) {
+                    form.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+        
+        // Show sticky CTA after scrolling
+        window.addEventListener('scroll', function() {
+            const stickyCTA = document.querySelector('.sticky-cta');
+            if (window.scrollY > 500) {
+                stickyCTA.classList.add('show');
+            }
+        });
+    </script>
+</body>
+</html>
